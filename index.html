@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="#" class="logo">
+                <i class="fa-brands fa-airbnb"></i> airbnb
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <div class="search-bar">
+                <div class="search-item">Anywhere</div>
+                <div class="search-item">Any week</div>
+                <div class="search-item">Add guests</div>
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-right">
+            <a href="#" class="host-link">Airbnb your home</a>
+            <div class="profile-menu">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-circle-user fa-xl" style="color: #717171;"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Category Filter Section -->
+    <div class="categories">
+        <div class="category active">
+            <i class="fa-solid fa-umbrella-beach category-icon"></i>
+            <span class="category-name">Beachfront</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-house-chimney-window category-icon"></i>
+            <span class="category-name">Cabins</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-rocket category-icon"></i>
+            <span class="category-name">OMG!</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-fire category-icon"></i>
+            <span class="category-name">Trending</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-water category-icon"></i>
+            <span class="category-name">Lakefront</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-campground category-icon"></i>
+            <span class="category-name">Camping</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-city category-icon"></i>
+            <span class="category-name">Iconic cities</span>
+        </div>
+        <div class="category">
+            <i class="fa-solid fa-snowflake category-icon"></i>
+            <span class="category-name">Arctic</span>
+        </div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <main>
+        <div class="property-grid">
+            <!-- Property 1 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Beach+House" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Malibu, California</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.96</span>
+                    </div>
+                    <span class="distance">2,304 kilometers away</span>
+                    <span class="date-range">Oct 15 - 20</span>
+                    <span class="price"><span>$450</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Cozy+Cabin" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Aspen, Colorado</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.85</span>
+                    </div>
+                    <span class="distance">1,000 kilometers away</span>
+                    <span class="date-range">Nov 1 - 6</span>
+                    <span class="price"><span>$300</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=UFO+House" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Joshua Tree, California</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.99</span>
+                    </div>
+                    <span class="distance">2,100 kilometers away</span>
+                    <span class="date-range">Oct 20 - 25</span>
+                    <span class="price"><span>$650</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=City+Loft" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">New York, New York</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.75</span>
+                    </div>
+                    <span class="distance">150 kilometers away</span>
+                    <span class="date-range">Dec 10 - 15</span>
+                    <span class="price"><span>$200</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Lake+House" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Lake Tahoe, Nevada</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.90</span>
+                    </div>
+                    <span class="distance">2,500 kilometers away</span>
+                    <span class="date-range">Sep 15 - 22</span>
+                    <span class="price"><span>$400</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Treehouse" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Portland, Oregon</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.98</span>
+                    </div>
+                    <span class="distance">2,800 kilometers away</span>
+                    <span class="date-range">Oct 1 - 5</span>
+                    <span class="price"><span>$250</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 7 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Igloo" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Reykjavik, Iceland</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.88</span>
+                    </div>
+                    <span class="distance">4,000 kilometers away</span>
+                    <span class="date-range">Jan 10 - 15</span>
+                    <span class="price"><span>$350</span> night</span>
+                </div>
+            </div>
+
+            <!-- Property 8 -->
+            <div class="property-card">
+                <img src="https://placehold.co/400x400/eeeeee/aaaaaa?text=Desert+Dome" alt="Property Image" class="property-image">
+                <div class="property-info">
+                    <div class="property-header">
+                        <span class="location">Sedona, Arizona</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.92</span>
+                    </div>
+                    <span class="distance">1,800 kilometers away</span>
+                    <span class="date-range">Nov 15 - 20</span>
+                    <span class="price"><span>$280</span> night</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-left">
+            <span>© 2023 Airbnb Clone, Inc.</span>
+            <span style="color:#b0b0b0;">·</span>
+            <a href="#" class="footer-link">Terms</a>
+            <span style="color:#b0b0b0;">·</span>
+            <a href="#" class="footer-link">Sitemap</a>
+            <span style="color:#b0b0b0;">·</span>
+            <a href="#" class="footer-link">Privacy</a>
+        </div>
+        <div class="footer-right">
+            <span><i class="fa-solid fa-globe"></i> English (US)</span>
+            <span>$ USD</span>
+            <span>Support & resources <i class="fa-solid fa-angle-up"></i></span>
+        </div>
+    </footer>
+
+</body>
+</html>
