@@ -1,0 +1,280 @@
+/* Reset & Basic Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Circular, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, sans-serif;
+    color: #222222;
+    -webkit-font-smoothing: antialiased;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.font-bold {
+    font-weight: 600;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    height: 80px;
+    border-bottom: 1px solid #ebebeb;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #ff385c;
+    flex: 1 0 140px;
+}
+
+.logo img {
+    height: 32px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dddddd;
+    border-radius: 40px;
+    padding: 0 8px 0 24px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.05);
+    transition: box-shadow 0.2s ease;
+    height: 48px;
+    flex: 0 1 auto;
+}
+
+.search-bar:hover {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.18);
+}
+
+.search-btn {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0 16px;
+    color: #222222;
+}
+
+.add-guests {
+    color: #717171;
+    font-weight: 400;
+}
+
+.divider {
+    height: 24px;
+    width: 1px;
+    background-color: #dddddd;
+}
+
+.search-icon-btn {
+    background-color: #ff385c;
+    color: white;
+    border-radius: 50%;
+    padding: 10px;
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1 0 140px;
+}
+
+.host-btn {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 22px;
+}
+
+.host-btn:hover, .globe-btn:hover {
+    background-color: #f7f7f7;
+}
+
+.globe-btn {
+    padding: 12px;
+    border-radius: 22px;
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.profile-dropdown {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dddddd;
+    border-radius: 21px;
+    padding: 5px 5px 5px 12px;
+    gap: 12px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+}
+
+.profile-dropdown:hover {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.18);
+}
+
+.avatar {
+    color: #717171;
+}
+/* Category Filters */
+.category-bar {
+    display: flex;
+    padding: 24px 80px 0;
+    gap: 32px;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+    border-bottom: 1px solid #ebebeb;
+}
+
+.category-bar::-webkit-scrollbar {
+    display: none; /* WebKit */
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.6;
+    cursor: pointer;
+    min-width: max-content;
+    padding-bottom: 14px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.category-item:hover {
+    opacity: 1;
+    border-bottom-color: #dddddd;
+}
+
+.category-item img {
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.category-item:hover img {
+    opacity: 1;
+}
+
+.category-item span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Listings Grid */
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 24px 80px;
+}
+
+.listing-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.image-container {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.listing-card:hover .image-container img {
+    transform: scale(1.05);
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 24px;
+    color: white;
+    text-shadow: 0 0 2px rgba(0,0,0,0.5);
+    background: transparent;
+    padding: 4px;
+}
+
+.listing-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.listing-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.listing-title-row h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.rating {
+    font-size: 14px;
+}
+
+.listing-distance, .listing-dates {
+    font-size: 15px;
+    color: #717171;
+}
+
+.listing-price {
+    font-size: 15px;
+    margin-top: 4px;
+    color: #222222;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1128px) {
+    .header, .category-bar, .listings-grid {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+@media (max-width: 744px) {
+    .header, .category-bar, .listings-grid {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .search-bar {
+        display: none; /* Simplify for very small screens */
+    }
+}
